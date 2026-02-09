@@ -15,7 +15,7 @@ job "filebrowser" {
       driver = "docker"
 
       config {
-        image = "filebrowser/filebrowser:latest"
+        image = "filebrowser/filebrowser@sha256:f2a9f7a16a05f46303f5a2e098f52cfe42285551e408e5cc0c71d7f0bc753f98"
         ports = ["http"]
         volumes = [
           "/opt/homelab/services/filebrowser/filebrowser.db:/database/filebrowser.db",
